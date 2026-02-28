@@ -42,8 +42,8 @@ const Navbar = () => {
         {/* Grandeur Logo Branding */}
         <Link to="/" className="logo-wrapper">
           <img
-            src="/logo-v2.png"
-            alt="Vadhaiyaan"
+            src="/sharp_logo.jpeg"
+            alt="SharpTechWedding Events"
             className="brand-logo"
           />
         </Link>
@@ -91,8 +91,8 @@ const Navbar = () => {
               PLAN YOUR EVENT
             </Link>
             <div className="social-links">
-              <a href="https://instagram.com/vadhaiyaan" target="_blank" rel="noopener noreferrer"><Instagram size={24} /></a>
-              <a href="tel:+919811567604"><Phone size={24} /></a>
+              <a href="https://www.instagram.com/sharptechweddings?igsh=Z244ZjF0eDhwNnRk" target="_blank" rel="noopener noreferrer"><Instagram size={24} /></a>
+              <a href="tel:+917976156059"><Phone size={24} /></a>
             </div>
           </div>
         </div>
@@ -176,7 +176,7 @@ const Navbar = () => {
           /* Global 'Slim Grandeur' Logo: 100px height for initial state across all sections */
           height: ${!isScrolled ? '100px' : '130px'};
           width: auto;
-          filter: brightness(0) invert(1) drop-shadow(0px 4px 12px rgba(0,0,0,0.4));
+          /* removed filter for jpeg */
           transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
           transform-origin: center;
         }

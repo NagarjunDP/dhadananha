@@ -14,20 +14,20 @@ const Contact = () => {
         {
             icon: <Phone size={20} />,
             label: "Call Us",
-            value: "+91 98115 67604",
-            link: "tel:+919811567604"
+            value: "+91 79761 56059",
+            link: "tel:+917976156059"
         },
         {
             icon: <MessageCircle size={20} />,
             label: "WhatsApp",
             value: "Chat with us",
-            link: "https://wa.me/919811567604"
+            link: "https://wa.me/917976156059"
         },
         {
             icon: <Mail size={20} />,
             label: "Email",
-            value: "hello@vadhaiyaan.com",
-            link: "mailto:hello@vadhaiyaan.com"
+            value: "hello@sharptechweddings.com",
+            link: "mailto:hello@sharptechweddings.com"
         }
     ];
 
@@ -36,7 +36,7 @@ const Contact = () => {
             {/* HERO SECTION */}
             <section className="contact-hero">
                 <div className="container relative">
-                    <img src="/logo-v2.png" alt="" className="hero-ghost-logo" />
+                    <img src="/sharp_logo.jpeg" alt="" className="hero-ghost-logo" />
                     <motion.div
                         initial={{ opacity: 0, scale: 0.95 }}
                         animate={{ opacity: 1, scale: 1 }}
@@ -113,7 +113,7 @@ const Contact = () => {
                             <div className="form-row-split">
                                 <div className="form-group-floating">
                                     <label>Email Address</label>
-                                    <input type="email" placeholder="hello@vadhaiyaan.com" required />
+                                    <input type="email" placeholder="hello@sharptechweddings.com" required />
                                 </div>
                                 <div className="form-group-floating">
                                     <label>Phone</label>
@@ -143,7 +143,7 @@ const Contact = () => {
                                 <textarea rows="4" placeholder="Tell us about your dream..." required></textarea>
                             </div>
 
-                            <button type="submit" className="btn-vadhaiyaan-submit">
+                            <button type="submit" className="btn-sharptechweddings-submit">
                                 Begin the Journey
                             </button>
                         </form>
@@ -374,7 +374,7 @@ const Contact = () => {
                     gap: 40px;
                 }
 
-                .btn-vadhaiyaan-submit {
+                .btn-sharptechweddings-submit {
                     padding: 20px;
                     background: #C6A75E;
                     color: white;
@@ -388,7 +388,7 @@ const Contact = () => {
                     margin-top: 20px;
                 }
 
-                .btn-vadhaiyaan-submit:hover {
+                .btn-sharptechweddings-submit:hover {
                     background: #B59650;
                     transform: translateY(-2px);
                     box-shadow: 0 10px 20px rgba(198, 167, 94, 0.15);

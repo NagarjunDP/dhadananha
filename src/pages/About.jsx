@@ -31,7 +31,7 @@ const About = () => {
                     </motion.h1>
                     <motion.div variants={fadeIn} className="about-content-main">
                         <p>
-                            Vadhaiyaan is a premier wedding planning firm located in Pitampura, Delhi.
+                            SharpTechWedding Events is a premier wedding planning firm located in Pitampura, Delhi.
                             Founded in 2019, we emerged from a shared vision to redefine the
                             landscape of Indian celebrations through the lens of modern luxury
                             and timeless tradition.

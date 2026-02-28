@@ -15,7 +15,7 @@ const AboutV2 = () => {
                             className="logo-style-header"
                         >
                             <span className="brand-label">THE COLLECTIVE</span>
-                            <h2 className="brand-title">VADHAIYAAN</h2>
+                            <h2 className="brand-title">SHARPTECHWEDDING EVENTS</h2>
                         </motion.div>
 
                         <div className="narrative-wrap">
@@ -27,7 +27,7 @@ const AboutV2 = () => {
                             >
                                 <h3 className="sub-tagline italic">Where modern luxury meets timeless tradition.</h3>
                                 <p className="body-text">
-                                    Vadhaiyaan is more than an event agency; it is a creative collective
+                                    SharpTechWedding Events is more than an event agency; it is a creative collective
                                     dedicated to the art of celebration. We believe that every wedding
                                     is a bespoke masterpiece, waiting to be curated with precision,
                                     passion, and a touch of magic.
@@ -47,7 +47,7 @@ const AboutV2 = () => {
                                 </p>
                                 <div className="editorial-signature">
                                     <span className="sc-label">ARTFULLY CURATED BY</span>
-                                    <span className="sc-brand">VADHAIYAAN</span>
+                                    <span className="sc-brand">SHARPTECHWEDDING EVENTS</span>
                                 </div>
                             </motion.div>
                         </div>

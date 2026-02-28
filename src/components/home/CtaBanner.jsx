@@ -13,7 +13,7 @@ const CtaBanner = () => {
             transition={{ duration: 0.8 }}
           >
             <div className="cta-header">
-              <img src="/logo-v2.png" alt="Vadhaiyaan Crown" className="cta-logo-minimal" />
+              <img src="/sharp_logo.jpeg" alt="SharpTechWedding Events Crown" className="cta-logo-minimal" />
               <h2 className="cta-title-minimal">Ready to begin your journey?</h2>
             </div>
 
@@ -21,10 +21,10 @@ const CtaBanner = () => {
 
             <div className="cta-actions-slim">
               <div className="action-row">
-                <a href="mailto:hello@vadhaiyaan.com" className="cta-pill">Email Us</a>
-                <a href="tel:+919811567604" className="cta-pill">Call Directly</a>
+                <a href="mailto:hello@sharptechweddings.com" className="cta-pill">Email Us</a>
+                <a href="tel:+917976156059" className="cta-pill">Call Directly</a>
                 <a
-                  href="https://wa.me/919811567604"
+                  href="https://wa.me/917976156059"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="cta-pill-highlight"
@@ -57,7 +57,7 @@ const CtaBanner = () => {
 
         .cta-logo-minimal {
           height: 60px;
-          filter: brightness(0) invert(1);
+          /* removed filter for jpeg */
           opacity: 0.9;
         }
 

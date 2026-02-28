@@ -29,8 +29,8 @@ const InstagramWall = () => {
                     </motion.h2>
                     <div className="wall-badges">
                         <span className="label-caps gold-text">REAL MOMENTS · REAL MAGIC · REAL WEDDINGS</span>
-                        <a href="https://instagram.com/vadhaiyaan" target="_blank" rel="noopener noreferrer" className="insta-badge">
-                            <Instagram size={16} /> @vadhaiyaan
+                        <a href="https://www.instagram.com/sharptechweddings?igsh=Z244ZjF0eDhwNnRk" target="_blank" rel="noopener noreferrer" className="insta-badge">
+                            <Instagram size={16} /> @sharptechweddings
                         </a>
                     </div>
                 </header>
@@ -59,7 +59,7 @@ const InstagramWall = () => {
                 <div className="ticker-content">
                     {[1, 2, 3].map(i => (
                         <span key={i} className="ticker-item">
-                            ✦ @VADHAIYAAN · WEDDINGS ✦ EVENTS ✦ MAGIC ✦ @VADHAIYAAN · FOLLOW US ✦ REAL MOMENTS
+                            ✦ @SHARPTECHWEDDING EVENTS · WEDDINGS ✦ EVENTS ✦ MAGIC ✦ @SHARPTECHWEDDING EVENTS · FOLLOW US ✦ REAL MOMENTS
                         </span>
                     ))}
                 </div>
@@ -67,8 +67,8 @@ const InstagramWall = () => {
 
             <div className="wall-cta text-center reveal-on-scroll">
                 <p className="cta-text italic">"Every event we create lives on our feed."</p>
-                <a href="https://instagram.com/vadhaiyaan" target="_blank" rel="noopener noreferrer" className="btn btn-outline">
-                    Follow @vadhaiyaan on Instagram →
+                <a href="https://www.instagram.com/sharptechweddings?igsh=Z244ZjF0eDhwNnRk" target="_blank" rel="noopener noreferrer" className="btn btn-outline">
+                    Follow @sharptechweddings on Instagram →
                 </a>
             </div>
 

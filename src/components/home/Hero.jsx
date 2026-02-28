@@ -53,8 +53,8 @@ const Hero = () => {
           {/* Logo Branding - Ultra Grandeur Scale */}
           <div className="hero-logo-container">
             <img
-              src="/logo-v2.png"
-              alt="Vadhaiyaan"
+              src="/sharp_logo.jpeg"
+              alt="SharpTechWedding Events"
               className="hero-brand-logo-max"
             />
           </div>
@@ -65,17 +65,17 @@ const Hero = () => {
             </div>
 
             <h1 className="hero-title-refined">
-              Making your happily <br />
-              ever after <span className="highlight-magical">‘MAGICAL’</span>
+              Luxury Wedding Planner in <br />
+              <span className="highlight-magical">North India.</span>
             </h1>
 
             <p className="hero-subtext-refined">
-              Crafting your most beautiful moments forever — where every detail tells your unique story.
+              We Plan || You Celebrate ||
             </p>
           </div>
 
           <div className="hero-actions-creative">
-            <Link to="/contact" className="btn-vadhaiyaan-gold">
+            <Link to="/contact" className="btn-sharptechweddings-gold">
               <span className="btn-text">PLAN NOW</span>
               <div className="btn-glow" />
             </Link>
@@ -142,7 +142,7 @@ const Hero = () => {
 
         .hero-brand-logo-max {
           height: 280px;
-          filter: brightness(0) invert(1);
+          /* removed filter for jpeg */
           opacity: 0.98;
           transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
         }
@@ -209,7 +209,7 @@ const Hero = () => {
           margin-top: 30px;
         }
 
-        .btn-vadhaiyaan-gold {
+        .btn-sharptechweddings-gold {
           position: relative;
           text-decoration: none;
           padding: 18px 55px;
@@ -245,17 +245,17 @@ const Hero = () => {
           z-index: 1;
         }
 
-        .btn-vadhaiyaan-gold:hover {
+        .btn-sharptechweddings-gold:hover {
           transform: translateY(-5px) scale(1.03);
           box-shadow: 0 20px 50px rgba(198, 167, 94, 0.5);
           background: #D4B66B; /* Slightly lighter gold on hover */
         }
 
-        .btn-vadhaiyaan-gold:hover .btn-glow {
+        .btn-sharptechweddings-gold:hover .btn-glow {
           opacity: 1;
         }
 
-        .btn-vadhaiyaan-gold:hover .btn-text {
+        .btn-sharptechweddings-gold:hover .btn-text {
           letter-spacing: 0.55em;
           text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
         }
@@ -284,7 +284,7 @@ const Hero = () => {
             font-size: 26px;
           }
 
-          .btn-vadhaiyaan-gold {
+          .btn-sharptechweddings-gold {
             padding: 14px 45px;
             border-radius: 100px / 40px;
           }

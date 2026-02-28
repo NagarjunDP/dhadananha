@@ -48,7 +48,7 @@ const FloatingCollective = () => {
                     >
                         {/* INSTAGRAM CTA */}
                         <motion.a
-                            href="https://instagram.com/vadhaiyaan"
+                            href="https://www.instagram.com/sharptechweddings?igsh=Z244ZjF0eDhwNnRk"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="collective-item instagram"
@@ -63,7 +63,7 @@ const FloatingCollective = () => {
 
                         {/* WHATSAPP CTA */}
                         <motion.a
-                            href="https://wa.me/919811567604?text=Hi! I am looking for a premier event planner."
+                            href="https://wa.me/917976156059?text=Hi! I am looking for a premier event planner."
                             target="_blank"
                             rel="noopener noreferrer"
                             className="collective-item whatsapp"

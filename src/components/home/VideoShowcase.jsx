@@ -25,7 +25,7 @@ const VideoShowcase = () => {
             <iframe
               className="video-iframe"
               src={`https://www.youtube.com/embed/${videoId}?rel=0&modestbranding=1`}
-              title="Vadhaiyaan Highlight Film"
+              title="SharpTechWedding Events Highlight Film"
               frameBorder="0"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
               allowFullScreen

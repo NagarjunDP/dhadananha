@@ -36,7 +36,7 @@ const OurFilms = () => {
                         <iframe
                             className="film-iframe"
                             src={`https://www.youtube.com/embed/${videoId}?rel=0&modestbranding=1&autohide=1&showinfo=0`}
-                            title="Vadhaiyaan Highlight Film"
+                            title="SharpTechWedding Events Highlight Film"
                             frameBorder="0"
                             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                             allowFullScreen
@@ -51,7 +51,7 @@ const OurFilms = () => {
                 <div className="films-footer">
                     <p className="narrative-text">
                         Every frame is a curated memory, every second a story of love.
-                        Experience the grandeur of Vadhaiyaan weddings.
+                        Experience the grandeur of SharpTechWedding Events weddings.
                     </p>
                     <a href="/gallery#films" className="view-more-link">
                         VIEW ALL FILMS

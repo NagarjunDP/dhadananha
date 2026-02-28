@@ -51,7 +51,7 @@ const Services = () => {
         <main className="services-page">
             <section className="services-hero">
                 <div className="container relative">
-                    <img src="/logo-v2.png" alt="" className="services-hero-ghost" />
+                    <img src="/sharp_logo.jpeg" alt="" className="services-hero-ghost" />
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
@@ -83,7 +83,7 @@ const Services = () => {
                                     <li key={i}>{item}</li>
                                 ))}
                             </ul>
-                            <a href="/contact" className="btn-vadhaiyaan-gold">Request Consultation</a>
+                            <a href="/contact" className="btn-sharptechweddings-gold">Request Consultation</a>
                         </motion.div>
 
                         <motion.div
@@ -213,7 +213,7 @@ const Services = () => {
           font-size: 10px;
         }
 
-        .btn-vadhaiyaan-gold {
+        .btn-sharptechweddings-gold {
             display: inline-block;
             padding: 16px 36px;
             background: #C6A75E;
@@ -226,7 +226,7 @@ const Services = () => {
             transition: all 0.4s ease;
         }
 
-        .btn-vadhaiyaan-gold:hover {
+        .btn-sharptechweddings-gold:hover {
             background: #B59650;
             transform: translateY(-2px);
             box-shadow: 0 10px 20px rgba(198, 167, 94, 0.2);

@@ -16,9 +16,9 @@ const InstagramFeed = () => {
     <section className="instagram-feed">
       <div className="marquee-container">
         <div className="marquee-content">
-          <span className="marquee-text">Follow our journey @vadhaiyaan</span>
+          <span className="marquee-text">Follow our journey @sharptechweddings</span>
           <span className="marquee-text">The Art of Celebration</span>
-          <span className="marquee-text">Follow our journey @vadhaiyaan</span>
+          <span className="marquee-text">Follow our journey @sharptechweddings</span>
           <span className="marquee-text">The Art of Celebration</span>
         </div>
       </div>
@@ -27,13 +27,13 @@ const InstagramFeed = () => {
         {instagramImages.map((img, index) => (
           <motion.a
             key={index}
-            href="https://instagram.com/vadhaiyaan"
+            href="https://www.instagram.com/sharptechweddings?igsh=Z244ZjF0eDhwNnRk"
             target="_blank"
             rel="noopener noreferrer"
             className="insta-item"
             whileHover={{ opacity: 0.9 }}
           >
-            <img src={img} alt={`Vadhaiyaan Instagram ${index + 1}`} className="insta-img" />
+            <img src={img} alt={`SharpTechWedding Events Instagram ${index + 1}`} className="insta-img" />
             <div className="insta-overlay">
               <Instagram size={24} color="white" />
             </div>

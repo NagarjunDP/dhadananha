@@ -10,7 +10,7 @@ const Footer = () => {
       <div className="container">
         {/* THE BRAND FINALE — ULTRA LOGO */}
         <div className="footer-hero">
-          <img src="/logo-v2.png" alt="Vadhaiyaan" className="footer-logo-massive" />
+          <img src="/sharp_logo.jpeg" alt="SharpTechWedding Events" className="footer-logo-massive" />
           <div className="footer-tagline-wrap">
             <span className="eyebrow-gold">ESTABLISHED IN EXCELLENCE</span>
             <h2 className="footer-statement">Making your <span className="italic">most beautiful</span> moments last forever.</h2>
@@ -34,8 +34,8 @@ const Footer = () => {
           <div className="footer-contact">
             <span className="footer-label">GET IN TOUCH</span>
             <div className="contact-details">
-              <a href="mailto:hello@vadhaiyaan.com" className="contact-link-gold">hello@vadhaiyaan.com</a>
-              <a href="tel:+919811567604" className="contact-link-gold">+91 98115 67604</a>
+              <a href="mailto:hello@sharptechweddings.com" className="contact-link-gold">hello@sharptechweddings.com</a>
+              <a href="tel:+917976156059" className="contact-link-gold">+91 79761 56059</a>
               <p className="location-text">New Delhi, India</p>
             </div>
           </div>
@@ -43,10 +43,10 @@ const Footer = () => {
           <div className="footer-social">
             <span className="footer-label">SOCIAL</span>
             <div className="social-stack">
-              <a href="https://instagram.com/vadhaiyaan" target="_blank" rel="noopener noreferrer" className="social-item">
+              <a href="https://www.instagram.com/sharptechweddings?igsh=Z244ZjF0eDhwNnRk" target="_blank" rel="noopener noreferrer" className="social-item">
                 <Instagram size={18} /> <span>Instagram</span>
               </a>
-              <a href="https://youtube.com/@vadhaiyaan" target="_blank" rel="noopener noreferrer" className="social-item">
+              <a href="https://youtube.com/@sharptechweddings" target="_blank" rel="noopener noreferrer" className="social-item">
                 <Youtube size={18} /> <span>Youtube</span>
               </a>
             </div>
@@ -56,7 +56,7 @@ const Footer = () => {
         {/* BOTTOM LEGAL STRIP */}
         <div className="footer-legal">
           <div className="legal-left">
-            © {currentYear} VADHAIYAAN · ALL RIGHTS RESERVED
+            © {currentYear} SHARPTECHWEDDING EVENTS · ALL RIGHTS RESERVED
           </div>
           <div className="legal-right">
             <span className="legal-link">PRIVACY POLICY</span>
@@ -88,7 +88,7 @@ const Footer = () => {
         .footer-logo-massive {
           height: 120px; /* Compacted from 240px as requested */
           width: auto;
-          filter: brightness(0) invert(1);
+          /* removed filter for jpeg */
           opacity: 0.98;
           display: block;
           margin: 0 auto 20px; /* Tighter margin */
@@ -98,7 +98,7 @@ const Footer = () => {
         .cta-logo-static {
             height: 80px;
             margin-bottom: 40px;
-            filter: brightness(0) invert(1);
+            /* removed filter for jpeg */
         }
 
         .footer-tagline-wrap {
