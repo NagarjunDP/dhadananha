@@ -13,7 +13,7 @@ const CtaBanner = () => {
             transition={{ duration: 0.8 }}
           >
             <div className="cta-header">
-              <img src="/sharp_logo.jpeg" alt="SharpTechWedding Events Crown" className="cta-logo-minimal" />
+              <img src="/logo.png" alt="SharpTechWedding Events Crown" className="cta-logo-minimal" />
               <h2 className="cta-title-minimal">Ready to begin your journey?</h2>
             </div>
 
