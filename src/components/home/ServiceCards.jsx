@@ -27,18 +27,6 @@ const services = [
     icon: "🎶"
   },
   {
-    title: "Photography",
-    description: "Capturing every tear, laugh, and stolen glance",
-    image: "https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&q=80",
-    icon: "📸"
-  },
-  {
-    title: "Choreography",
-    description: "Your first dance, perfectly choreographed",
-    image: "https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&q=80",
-    icon: "💃"
-  },
-  {
     title: "Hospitality",
     description: "Seamless guest experience, start to finish",
     image: "https://images.unsplash.com/photo-1505236858219-8359eb29e329?auto=format&fit=crop&q=80",
@@ -94,7 +82,7 @@ const ServiceCards = () => {
                   <span className="service-icon">{service.icon}</span>
                   <h3 className="service-title">{service.title}</h3>
                   <p className="service-description">{service.description}</p>
-                 <Link to="/services" className="service-link">Explore Service</Link>
+                  <Link to="/services" className="service-link">Explore Service</Link>
                 </div>
               </motion.div>
             </SwiperSlide>

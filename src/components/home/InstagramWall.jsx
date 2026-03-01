@@ -59,7 +59,7 @@ const InstagramWall = () => {
                 <div className="ticker-content">
                     {[1, 2, 3].map(i => (
                         <span key={i} className="ticker-item">
-                            ✦ @SHARPTECHWEDDING EVENTS · WEDDINGS ✦ EVENTS ✦ MAGIC ✦ @SHARPTECHWEDDING EVENTS · FOLLOW US ✦ REAL MOMENTS
+                            ✦ @SHARPTECH WEDDINGS EVENTS · WEDDINGS ✦ EVENTS ✦ MAGIC ✦ @SHARPTECH WEDDINGS EVENTS · FOLLOW US ✦ REAL MOMENTS
                         </span>
                     ))}
                 </div>

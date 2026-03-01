@@ -10,7 +10,7 @@ const Footer = () => {
       <div className="container">
         {/* THE BRAND FINALE — ULTRA LOGO */}
         <div className="footer-hero">
-          <img src="/sharp_logo.jpeg" alt="SharpTechWedding Events" className="footer-logo-massive" />
+          <img src="/logo.png" alt="SharpTechWedding Events" className="footer-logo-massive" />
           <div className="footer-tagline-wrap">
             <span className="eyebrow-gold">ESTABLISHED IN EXCELLENCE</span>
             <h2 className="footer-statement">Making your <span className="italic">most beautiful</span> moments last forever.</h2>
@@ -56,7 +56,7 @@ const Footer = () => {
         {/* BOTTOM LEGAL STRIP */}
         <div className="footer-legal">
           <div className="legal-left">
-            © {currentYear} SHARPTECHWEDDING EVENTS · ALL RIGHTS RESERVED
+            © {currentYear} SHARPTECH WEDDINGS EVENTS · ALL RIGHTS RESERVED
           </div>
           <div className="legal-right">
             <span className="legal-link">PRIVACY POLICY</span>

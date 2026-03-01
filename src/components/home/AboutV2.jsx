@@ -15,7 +15,7 @@ const AboutV2 = () => {
                             className="logo-style-header"
                         >
                             <span className="brand-label">THE COLLECTIVE</span>
-                            <h2 className="brand-title">SHARPTECHWEDDING EVENTS</h2>
+                            <h2 className="brand-title">SHARPTECH WEDDINGS</h2>
                         </motion.div>
 
                         <div className="narrative-wrap">
@@ -27,7 +27,7 @@ const AboutV2 = () => {
                             >
                                 <h3 className="sub-tagline italic">Where modern luxury meets timeless tradition.</h3>
                                 <p className="body-text">
-                                    SharpTechWedding Events is more than an event agency; it is a creative collective
+                                    SharpTech Weddings is more than an event agency; it is a creative collective
                                     dedicated to the art of celebration. We believe that every wedding
                                     is a bespoke masterpiece, waiting to be curated with precision,
                                     passion, and a touch of magic.
@@ -47,7 +47,7 @@ const AboutV2 = () => {
                                 </p>
                                 <div className="editorial-signature">
                                     <span className="sc-label">ARTFULLY CURATED BY</span>
-                                    <span className="sc-brand">SHARPTECHWEDDING EVENTS</span>
+                                    <span className="sc-brand">SHARPTECH WEDDINGS</span>
                                 </div>
                             </motion.div>
                         </div>
@@ -113,13 +113,15 @@ const AboutV2 = () => {
 
                 .brand-title {
                     font-family: var(--font-display);
-                    font-size: 88px;
-                    letter-spacing: 0.4em;
+                    font-size: clamp(2.5rem, 6vw, 4.5rem);
+                    letter-spacing: 0.15em;
                     font-weight: 300;
-                    margin-left: 0.4em; /* Compensate for last letter spacing */
-                    color: var(--color-primary); /* Brand Orange/Gold */
-                    line-height: 1;
+                    color: var(--color-primary);
+                    line-height: 1.1;
                     text-transform: uppercase;
+                    margin: 0 auto;
+                    max-width: 100%;
+                    word-wrap: break-word;
                 }
 
                 /* Narrative Layout */
@@ -221,9 +223,9 @@ const AboutV2 = () => {
                     .about-v2-container { padding: 80px 0 60px; }
                     .logo-style-header { margin-bottom: 60px; }
                     .brand-title { 
-                        font-size: 32px; /* Reduced further to prevent overflow */
-                        letter-spacing: 0.15em; /* Adjusted for mobile fit */
-                        margin-left: 0.15em; 
+                        font-size: clamp(1.8rem, 8vw, 2.5rem);
+                        letter-spacing: 0.1em;
+                        line-height: 1.2;
                     }
                     .brand-label { font-size: 9px; letter-spacing: 0.4em; margin-bottom: 16px; }
                     

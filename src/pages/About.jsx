@@ -24,17 +24,19 @@ const About = () => {
                     {...staggerContainer}
                     className="about-section top-border"
                 >
-                    <motion.span variants={fadeIn} className="eyebrow-gold">ESTABLISHED 2019</motion.span>
+                    <motion.span variants={fadeIn} className="eyebrow-gold">PREMIUM WEDDING PLANNING</motion.span>
                     <motion.h1 variants={fadeIn} className="about-title">
-                        A creative collective <br />
-                        <span className="italic">born in New Delhi.</span>
+                        Luxury Wedding Planner in <br />
+                        <span className="italic">North India.</span>
                     </motion.h1>
                     <motion.div variants={fadeIn} className="about-content-main">
+                        <p style={{ color: '#C6A75E', fontWeight: '500', marginBottom: '20px' }}>
+                            We Plan || You Celebrate
+                        </p>
                         <p>
-                            SharpTechWedding Events is a premier wedding planning firm located in Pitampura, Delhi.
-                            Founded in 2019, we emerged from a shared vision to redefine the
-                            landscape of Indian celebrations through the lens of modern luxury
-                            and timeless tradition.
+                            SharpTech Weddings is a creative collective dedicated to the art of celebration.
+                            We believe that every wedding is a bespoke masterpiece, waiting to be curated with
+                            precision, passion, and a touch of magic.
                         </p>
                     </motion.div>
                 </motion.section>
@@ -44,16 +46,15 @@ const About = () => {
                     {...staggerContainer}
                     className="about-section"
                 >
-                    <motion.span variants={fadeIn} className="eyebrow-gold">THE VISIONARIES</motion.span>
-                    <motion.h2 variants={fadeIn} className="about-subtitle">
-                        Maddy. Aakriti. Yashnit.
+                    <motion.span variants={fadeIn} className="eyebrow-gold">OUR APPROACH</motion.span>
+                    <motion.h2 variants={fadeIn} className="about-subtitle" style={{ letterSpacing: '0.1em', textTransform: 'uppercase' }}>
+                        CREATING • CELEBRATING • COORDINATING 🎉🎆
                     </motion.h2>
                     <motion.div variants={fadeIn} className="about-content-sub">
                         <p>
-                            Led by this dynamic trio, our team brings together diverse expertise
-                            in design, logistics, and creative direction. We believe that every
-                            wedding is a bespoke masterpiece, waiting to be curated with
-                            precision, passion, and a touch of magic.
+                            Our team brings together expertise in design, logistics, and creative direction.
+                            We transform your vision into an unforgettable reality, ensuring every moment
+                            is handled with the utmost care and sophistication.
                         </p>
                     </motion.div>
                 </motion.section>

@@ -24,20 +24,6 @@ const services = [
         image: "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&q=80"
     },
     {
-        id: "photography",
-        title: "Photography",
-        description: "Capturing every tear, laugh, and stolen glance. Our cinematographers tell your story through an editorial and emotional lens.",
-        includes: ["Candid Photography", "Cinematic Films", "Pre-wedding Shoots", "Same-day Edits"],
-        image: "https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&q=80"
-    },
-    {
-        id: "choreography",
-        title: "Choreography",
-        description: "Your first dance, perfectly choreographed. We bring professional dance masters to ensure your Sangeet is nothing short of a Bollywood production.",
-        includes: ["Sangeet Production", "Concept Choreography", "Backstage Management", "Music Mixing"],
-        image: "https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&q=80"
-    },
-    {
         id: "hospitality",
         title: "Hospitality",
         description: "Seamless guest experience, start to finish. We handle the RSVPs, check-ins, and on-ground helpdesk so you can be a guest at your own wedding.",
@@ -51,7 +37,7 @@ const Services = () => {
         <main className="services-page">
             <section className="services-hero">
                 <div className="container relative">
-                    <img src="/sharp_logo.jpeg" alt="" className="services-hero-ghost" />
+                    <img src="/logo.png" alt="" className="services-hero-ghost" />
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}

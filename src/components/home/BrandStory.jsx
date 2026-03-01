@@ -50,7 +50,7 @@ const BrandStory = () => {
               </p>
               <div className="signature-block">
                 <span className="signature-label">Artfully Curated by</span>
-                <span className="signature-name">SHARPTECHWEDDING EVENTS</span>
+                <span className="signature-name">SHARPTECH WEDDINGS EVENTS</span>
               </div>
             </motion.div>
 

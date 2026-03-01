@@ -53,8 +53,8 @@ const Hero = () => {
           {/* Logo Branding - Ultra Grandeur Scale */}
           <div className="hero-logo-container">
             <img
-              src="/sharp_logo.jpeg"
-              alt="SharpTechWedding Events"
+              src="/logo.png"
+              alt="SharpTech Weddings"
               className="hero-brand-logo-max"
             />
           </div>
@@ -70,7 +70,7 @@ const Hero = () => {
             </h1>
 
             <p className="hero-subtext-refined">
-              We Plan || You Celebrate ||
+              We Plan || You Celebrate
             </p>
           </div>
 

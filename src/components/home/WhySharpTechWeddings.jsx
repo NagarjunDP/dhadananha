@@ -29,7 +29,7 @@ const reasons = [
   }
 ];
 
-const WhySharpTechWeddingEvents = () => {
+const WhySharpTechWeddings = () => {
   return (
     <section className="why-sharptechweddings section">
       <div className="container">
@@ -40,7 +40,7 @@ const WhySharpTechWeddingEvents = () => {
             viewport={{ once: true }}
             className="eyebrow"
           >
-            WHY SHARPTECHWEDDING EVENTS
+            WHY SHARPTECH WEDDINGS
           </motion.span>
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
@@ -217,4 +217,4 @@ const WhySharpTechWeddingEvents = () => {
   );
 };
 
-export default WhySharpTechWeddingEvents;
+export default WhySharpTechWeddings;

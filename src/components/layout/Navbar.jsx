@@ -30,27 +30,9 @@ const Navbar = () => {
   return (
     <nav className={`navbar ${isScrolled ? 'navbar-scrolled' : 'navbar-transparent'} ${isMobileMenuOpen ? 'menu-is-open' : ''}`}>
       <div className="container nav-container">
-        {/* Navigation Toggle - Explicitly White and Visible on All Devices when Scrolled */}
-        <button
-          className="mobile-toggle"
-          onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-          aria-label="Toggle Navigation"
-        >
-          <Menu size={28} />
-        </button>
-
-        {/* Grandeur Logo Branding */}
-        <Link to="/" className="logo-wrapper">
-          <img
-            src="/sharp_logo.jpeg"
-            alt="SharpTechWedding Events"
-            className="brand-logo"
-          />
-        </Link>
-
-        {/* Desktop Menu */}
+        {/* Desktop Left Links */}
         <ul className="nav-links desktop-only">
-          {navLinks.map((link) => (
+          {navLinks.slice(0, 3).map((link) => (
             <li key={link.name}>
               <Link
                 to={link.path}
@@ -62,11 +44,51 @@ const Navbar = () => {
           ))}
         </ul>
 
-        {/* Contact Action - Desktop Only */}
+        {/* Centered Circular Logo */}
+        <Link to="/" className="logo-wrapper">
+          <img
+            src="/logo.png"
+            alt="SharpTech Weddings"
+            className="brand-logo"
+          />
+        </Link>
+
+        {/* Navigation Toggle - Mobile Only */}
+        <button
+          className="mobile-toggle"
+          onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+          aria-label="Toggle Navigation"
+        >
+          <Menu size={28} />
+        </button>
+
+        {/* Desktop Right Links/Actions */}
         <div className="nav-actions desktop-only">
-          <Link to="/contact" className="btn-luxury">
-            PLAN YOUR EVENT
-          </Link>
+          <ul className="nav-links">
+            {navLinks.slice(3).map((link) => (
+              <li key={link.name}>
+                <Link
+                  to={link.path}
+                  className={`nav-link ${location.pathname === link.path ? 'active' : ''}`}
+                >
+                  {link.name}
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <div className="nav-extra">
+            <a
+              href="https://www.instagram.com/sharptechweddings"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="nav-instagram"
+            >
+              <Instagram size={18} />
+            </a>
+            <Link to="/contact" className="btn-luxury">
+              PLAN NOW
+            </Link>
+          </div>
         </div>
       </div>
 
@@ -88,7 +110,7 @@ const Navbar = () => {
           </ul>
           <div className="mobile-menu-footer">
             <Link to="/contact" className="btn-luxury menu-btn" onClick={() => setIsMobileMenuOpen(false)}>
-              PLAN YOUR EVENT
+              PLAN NOW
             </Link>
             <div className="social-links">
               <a href="https://www.instagram.com/sharptechweddings?igsh=Z244ZjF0eDhwNnRk" target="_blank" rel="noopener noreferrer"><Instagram size={24} /></a>
@@ -106,98 +128,122 @@ const Navbar = () => {
           width: 100%;
           z-index: 1000;
           transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+          padding: 20px 0;
+        }
+
+        .navbar-scrolled {
+          padding: 10px 0;
         }
 
         .nav-container {
-          /* Global 'Slim Grandeur': Reduced background and blur for all pages when unscrolled */
-          background: ${!isScrolled ? 'rgba(0, 0, 0, 0.15)' : 'rgba(0, 0, 0, 0.25)'};
-          backdrop-filter: blur(${!isScrolled ? '8px' : '15px'});
-          -webkit-backdrop-filter: blur(${!isScrolled ? '8px' : '15px'});
-          border: 1px solid rgba(255, 255, 255, 0.08);
+          background: ${!isScrolled ? 'rgba(0, 0, 0, 0.2)' : 'rgba(10, 10, 10, 0.95)'};
+          backdrop-filter: blur(15px);
+          -webkit-backdrop-filter: blur(15px);
+          border: 1px solid rgba(255, 255, 255, 0.1);
           border-radius: 100px;
-          padding: 5px 35px;
+          padding: 0 40px;
           display: flex;
           justify-content: space-between;
           align-items: center;
           transition: all 0.5s ease;
           position: relative;
-          
-          /* Global 'Slim Grandeur' Dimensions: 80% width for all top-level navigations */
-          width: ${!isScrolled ? '80%' : '85%'};
-          max-width: ${!isScrolled ? '1000px' : '1100px'};
-          margin: 20px auto 0;
-        }
-
-        .navbar.menu-is-open .nav-container {
-          margin-top: 0;
-          width: 100%;
-          max-width: none;
-          background: transparent;
-          border: none;
-          backdrop-filter: none;
+          width: 90%;
+          max-width: 1200px;
+          margin: 0 auto;
+          height: 80px;
         }
 
         .navbar-scrolled .nav-container {
-          background: rgba(10, 10, 10, 0.95);
-          padding: 5px 30px;
+          height: 70px;
+          width: 95%;
           border-color: rgba(198, 167, 94, 0.3);
-          box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
-          margin-top: 10px;
-        }
-
-        /* Global Toggle Styles for Desktop & Mobile Visibility */
-        .mobile-toggle {
-          background: none;
-          border: none;
-          color: #FFFFFF !important;
-          cursor: pointer;
-          padding: 0;
-          display: flex;
-          align-items: center;
-          opacity: 1;
-          filter: drop-shadow(0px 2px 4px rgba(0,0,0,0.3));
-          transition: all 0.3s ease;
-          z-index: 100;
-        }
-
-        .navbar-scrolled .mobile-toggle {
-          color: #FFFFFF !important;
+          box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
         }
 
         .logo-wrapper {
+          position: absolute;
+          left: 50%;
+          top: 50%;
+          transform: translate(-50%, -50%);
           display: flex;
           align-items: center;
-          transition: transform 0.4s ease;
-          position: relative;
-          z-index: 10;
+          justify-content: center;
+          z-index: 20;
+          transition: all 0.5s ease;
+        }
+
+        .navbar-scrolled .logo-wrapper {
+          transform: translate(-50%, -50%) scale(0.9);
         }
 
         .brand-logo {
-          /* Global 'Slim Grandeur' Logo: 100px height for initial state across all sections */
-          height: ${!isScrolled ? '100px' : '130px'};
-          width: auto;
-          /* removed filter for jpeg */
-          transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
-          transform-origin: center;
+          height: 90px;
+          width: 90px;
+          object-fit: cover;
+          border-radius: 50%;
+          transition: all 0.5s ease;
         }
 
         .navbar-scrolled .brand-logo {
-          height: 85px;
+          height: 75px;
+          width: 75px;
         }
 
         .nav-links {
           display: flex;
+          align-items: center;
           gap: 30px;
           list-style: none;
           margin: 0;
           padding: 0;
         }
 
+        /* Nav links on either side of centered logo */
+        .desktop-only {
+          flex: 1;
+          display: flex;
+          align-items: center;
+        }
+
+        .nav-links.desktop-only:first-of-type {
+          justify-content: flex-start;
+          padding-right: 60px;
+        }
+
+        .nav-actions.desktop-only {
+          justify-content: flex-end;
+          padding-left: 60px;
+        }
+
+        .nav-extra {
+          display: flex;
+          align-items: center;
+          gap: 20px;
+          margin-left: 30px;
+          padding-left: 30px;
+          border-left: 1px solid rgba(255, 255, 255, 0.1);
+          height: 30px;
+        }
+
+        .nav-instagram {
+          color: #FFFFFF;
+          opacity: 0.7;
+          transition: all 0.3s ease;
+          display: flex;
+          align-items: center;
+        }
+
+        .nav-instagram:hover {
+          opacity: 1;
+          color: #C6A75E;
+          transform: translateY(-2px);
+        }
+
         .nav-link {
           font-family: var(--font-ui);
-          font-size: 10px;
+          font-size: 11px;
           text-transform: uppercase;
-          letter-spacing: 0.2em;
+          letter-spacing: 0.25em;
           color: #FFFFFF;
           text-decoration: none;
           opacity: 0.7;
@@ -206,16 +252,15 @@ const Navbar = () => {
           transition: 0.3s ease;
         }
 
-        .nav-link:hover, .nav-link.active { opacity: 1; }
+        .nav-link:hover, .nav-link.active { opacity: 1; color: #C6A75E; }
 
         .nav-link::after {
           content: '';
           position: absolute;
-          bottom: 0; left: 50%;
-          width: 0; height: 1.5px;
+          bottom: -5px; left: 0;
+          width: 0; height: 1px;
           background: #C6A75E;
-          transition: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-          transform: translateX(-50%);
+          transition: 0.4s ease;
         }
 
         .nav-link:hover::after, .nav-link.active::after { width: 100%; }
@@ -223,65 +268,62 @@ const Navbar = () => {
         .btn-luxury {
           background: transparent;
           border: 1px solid #C6A75E;
-          padding: 10px 24px;
+          padding: 12px 28px;
           color: #C6A75E;
           border-radius: 100px;
           text-decoration: none;
           font-family: var(--font-ui);
-          font-size: 9px;
-          letter-spacing: 0.15em;
+          font-size: 10px;
+          letter-spacing: 0.2em;
           transition: all 0.4s ease;
+          text-wrap: nowrap;
+          display: inline-flex;
+          align-items: center;
         }
 
         .btn-luxury:hover {
           background: #C6A75E;
           color: #000;
-          box-shadow: 0 0 20px rgba(198, 167, 94, 0.3);
+          box-shadow: 0 0 25px rgba(198, 167, 94, 0.4);
+        }
+
+        .mobile-toggle {
+          display: none;
+          background: none;
+          border: none;
+          color: #FFFFFF;
+          cursor: pointer;
         }
 
         @media (max-width: 992px) {
+          .navbar { padding: 15px 0; }
+          
           .nav-container {
-            width: 80%;
-            min-width: 250px;
-            margin-top: 20px;
-            padding: 0 15px;
-            display: flex;
-            justify-content: center; /* Center the logo */
-            gap: 20px;
-            height: 60px;
-            position: relative;
+            width: 90%;
+            height: 70px;
+            padding: 0 20px;
           }
+
+          .desktop-only { display: none !important; }
 
           .mobile-toggle {
-            position: absolute;
-            left: 15px;
-            top: 50%;
-            transform: translateY(-50%);
-            z-index: 100;
-          }
-
-          .navbar.menu-is-open .nav-container {
-            margin-top: 0;
+            display: block;
+            position: relative;
+            z-index: 30;
           }
 
           .logo-wrapper {
-            margin: 0; /* Remove margins for true centering */
+            height: 90px;
+            width: 90px;
           }
 
           .brand-logo {
-            height: 110px;
-            position: relative;
-            z-index: 1010;
+            height: 100%;
+            width: 100%;
           }
-
-          .navbar-scrolled .brand-logo {
-            height: 90px;
-          }
-
-          .desktop-only, .nav-actions { display: none !important; }
         }
 
-        /* Mobile Menu Overlay */
+        /* Mobile Menu */
         .mobile-menu {
           position: fixed;
           top: 0; left: 0; width: 100%; height: 100vh;
@@ -291,8 +333,7 @@ const Navbar = () => {
           flex-direction: column;
           justify-content: center;
           align-items: center;
-          padding: 40px;
-          transform: translateY(-110%);
+          transform: translateY(-100%);
           transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
         }
 
@@ -300,15 +341,10 @@ const Navbar = () => {
 
         .mobile-close {
           position: absolute;
-          top: 35px; 
-          left: 20px;
-          background: none; border: none; color: #FFFFFF;
+          top: 30px; right: 30px;
+          background: none; border: none; color: white;
           cursor: pointer;
-          opacity: 0.8;
-          transition: 0.3s;
         }
-        
-        .mobile-close:hover { opacity: 1; transform: rotate(90deg); }
 
         .mobile-nav-links {
           list-style: none;
@@ -316,38 +352,33 @@ const Navbar = () => {
           text-align: center;
         }
 
-        .mobile-nav-links li { margin-bottom: 30px; }
+        .mobile-nav-links li { margin: 25px 0; }
 
         .mobile-nav-links a {
           font-family: var(--font-display);
-          font-size: 36px;
-          color: #FFFFFF;
+          font-size: 32px;
+          color: white;
           text-decoration: none;
-          font-style: italic;
           transition: 0.3s;
         }
 
-        .mobile-nav-links a:hover {
-          color: #C6A75E;
-          padding-left: 10px;
-        }
+        .mobile-nav-links a:hover { color: #C6A75E; }
 
         .mobile-menu-footer {
-          margin-top: 40px;
+          margin-top: 50px;
+          width: 80%;
+          max-width: 300px;
           text-align: center;
-          width: 100%;
         }
-
-        .menu-btn { width: 100%; max-width: 280px; }
 
         .social-links {
-          margin-top: 35px;
           display: flex;
           justify-content: center;
-          gap: 30px;
+          gap: 25px;
+          margin-top: 30px;
         }
 
-        .social-links a { color: #FFFFFF; transition: 0.3s; }
+        .social-links a { color: white; transition: 0.3s; }
         .social-links a:hover { color: #C6A75E; }
       `}</style>
     </nav>

@@ -1,8 +1,42 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Mail, Phone, MapPin, Instagram, MessageCircle } from 'lucide-react';
 
 const Contact = () => {
+    const [formData, setFormData] = useState({
+        name: '',
+        email: '',
+        phone: '',
+        event: '',
+        date: '',
+        vision: ''
+    });
+
+    const handleChange = (e) => {
+        const { name, value } = e.target;
+        setFormData(prev => ({ ...prev, [name]: value }));
+    };
+
+    const handleSubmit = (e) => {
+        e.preventDefault();
+
+        // Construct WhatsApp message
+        const message = `*New Inquiry for SharpTech Weddings*%0A%0A` +
+            `*Name:* ${formData.name}%0A` +
+            `*Email:* ${formData.email}%0A` +
+            `*Phone:* ${formData.phone}%0A` +
+            `*Event:* ${formData.event}%0A` +
+            `*Date:* ${formData.date}%0A` +
+            `*Vision:* ${formData.vision}`;
+
+        const whatsappUrl = `https://wa.me/917976156059?text=${message}`;
+
+        // Open WhatsApp in a new tab
+        window.open(whatsappUrl, '_blank');
+
+        alert('Your inquiry details have been prepared for WhatsApp. Please send the message in the new tab!');
+    };
+
     const fadeIn = {
         initial: { opacity: 0, y: 20 },
         whileInView: { opacity: 1, y: 0 },
@@ -90,13 +124,13 @@ const Contact = () => {
                             <MapPin size={18} className="gold-icon" />
                             <div className="loc-text">
                                 <strong>Headquarters</strong><br />
-                                Pitampura, New Delhi, India
+                                Agra,India
                             </div>
                         </div>
 
                         <div className="map-wrapper">
                             <iframe
-                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d224345.8392319277!2d77.0688975472!3d28.5272803437!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd5b347ec45b%3A0x280e8fcae2bd3494!2sNew%20Delhi%2C%20Delhi!5e0!3m2!1sen!2sin!4v1709000000000!5m2!1sen!2sin"
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d113593.75881478144!2d77.876383688568!3d27.176470313174244!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39740d857c2f41d9%3A0x784aef38a1d5f2ac!2sAgra%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1709291123456!5m2!1sen!2sin"
                                 width="100%" height="280" style={{ border: 0 }} allowFullScreen="" loading="lazy">
                             </iframe>
                             <div className="map-overlay"></div>
@@ -104,27 +138,53 @@ const Contact = () => {
                     </motion.div>
 
                     <motion.div {...fadeIn} className="form-container">
-                        <form className="editorial-form" onSubmit={(e) => { e.preventDefault(); alert('Inquiry sent successfully!'); }}>
+                        <form className="editorial-form" onSubmit={handleSubmit}>
                             <div className="form-group-floating">
                                 <label>Your Name</label>
-                                <input type="text" placeholder="Magical Name" required />
+                                <input
+                                    type="text"
+                                    name="name"
+                                    placeholder="Magical Name"
+                                    value={formData.name}
+                                    onChange={handleChange}
+                                    required
+                                />
                             </div>
 
                             <div className="form-row-split">
                                 <div className="form-group-floating">
                                     <label>Email Address</label>
-                                    <input type="email" placeholder="hello@sharptechweddings.com" required />
+                                    <input
+                                        type="email"
+                                        name="email"
+                                        placeholder="hello@sharptechweddings.com"
+                                        value={formData.email}
+                                        onChange={handleChange}
+                                        required
+                                    />
                                 </div>
                                 <div className="form-group-floating">
                                     <label>Phone</label>
-                                    <input type="tel" placeholder="+91" required />
+                                    <input
+                                        type="tel"
+                                        name="phone"
+                                        placeholder="+91"
+                                        value={formData.phone}
+                                        onChange={handleChange}
+                                        required
+                                    />
                                 </div>
                             </div>
 
                             <div className="form-row-split">
                                 <div className="form-group-floating">
                                     <label>Celebration Type</label>
-                                    <select required>
+                                    <select
+                                        name="event"
+                                        value={formData.event}
+                                        onChange={handleChange}
+                                        required
+                                    >
                                         <option value="">Select Event</option>
                                         <option value="Wedding">Wedding</option>
                                         <option value="Engagement">Engagement</option>
@@ -134,13 +194,26 @@ const Contact = () => {
                                 </div>
                                 <div className="form-group-floating">
                                     <label>Planned Date</label>
-                                    <input type="date" required />
+                                    <input
+                                        type="date"
+                                        name="date"
+                                        value={formData.date}
+                                        onChange={handleChange}
+                                        required
+                                    />
                                 </div>
                             </div>
 
                             <div className="form-group-floating">
                                 <label>The Vision</label>
-                                <textarea rows="4" placeholder="Tell us about your dream..." required></textarea>
+                                <textarea
+                                    name="vision"
+                                    rows="4"
+                                    placeholder="Tell us about your dream..."
+                                    value={formData.vision}
+                                    onChange={handleChange}
+                                    required
+                                ></textarea>
                             </div>
 
                             <button type="submit" className="btn-sharptechweddings-submit">
