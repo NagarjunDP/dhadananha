@@ -29,8 +29,8 @@ const InstagramWall = () => {
                     </motion.h2>
                     <div className="wall-badges">
                         <span className="label-caps gold-text">REAL MOMENTS · REAL MAGIC · REAL WEDDINGS</span>
-                        <a href="https://www.instagram.com/sharptechweddings?igsh=Z244ZjF0eDhwNnRk" target="_blank" rel="noopener noreferrer" className="insta-badge">
-                            <Instagram size={16} /> @sharptechweddings
+                        <a href="https://www.instagram.com/Dhada Nanhaigsh=Z244ZjF0eDhwNnRk" target="_blank" rel="noopener noreferrer" className="insta-badge">
+                            <Instagram size={16} /> @dhadananha
                         </a>
                     </div>
                 </header>
@@ -59,7 +59,7 @@ const InstagramWall = () => {
                 <div className="ticker-content">
                     {[1, 2, 3].map(i => (
                         <span key={i} className="ticker-item">
-                            ✦ @SHARPTECH WEDDINGS EVENTS · WEDDINGS ✦ EVENTS ✦ MAGIC ✦ @SHARPTECH WEDDINGS EVENTS · FOLLOW US ✦ REAL MOMENTS
+                            ✦ @Dhada Nanha WEDDINGS EVENTS · WEDDINGS ✦ EVENTS ✦ MAGIC ✦ @Dhada Nanha WEDDINGS EVENTS · FOLLOW US ✦ REAL MOMENTS
                         </span>
                     ))}
                 </div>
@@ -67,8 +67,8 @@ const InstagramWall = () => {
 
             <div className="wall-cta text-center reveal-on-scroll">
                 <p className="cta-text italic">"Every event we create lives on our feed."</p>
-                <a href="https://www.instagram.com/sharptechweddings?igsh=Z244ZjF0eDhwNnRk" target="_blank" rel="noopener noreferrer" className="btn btn-outline">
-                    Follow @sharptechweddings on Instagram →
+                <a href="https://www.instagram.com/Dhada Nanhaigsh=Z244ZjF0eDhwNnRk" target="_blank" rel="noopener noreferrer" className="btn btn-outline">
+                    Follow @dhadananha on Instagram →
                 </a>
             </div>
 

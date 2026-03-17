@@ -21,7 +21,7 @@ const Contact = () => {
         e.preventDefault();
 
         // Construct WhatsApp message
-        const message = `*New Inquiry for SharpTech Weddings*%0A%0A` +
+        const message = `*New Inquiry for Dhada Nanha Weddings*%0A%0A` +
             `*Name:* ${formData.name}%0A` +
             `*Email:* ${formData.email}%0A` +
             `*Phone:* ${formData.phone}%0A` +
@@ -60,8 +60,8 @@ const Contact = () => {
         {
             icon: <Mail size={20} />,
             label: "Email",
-            value: "hello@sharptechweddings.com",
-            link: "mailto:hello@sharptechweddings.com"
+            value: "hello@dhadananha.com",
+            link: "mailto:hello@dhadananha.com"
         }
     ];
 
@@ -70,7 +70,7 @@ const Contact = () => {
             {/* HERO SECTION */}
             <section className="contact-hero">
                 <div className="container relative">
-                    <img src="/sharp_logo.jpeg" alt="" className="hero-ghost-logo" />
+                    <img src="/loogoo.jpg" alt="" className="hero-ghost-logo" />
                     <motion.div
                         initial={{ opacity: 0, scale: 0.95 }}
                         animate={{ opacity: 1, scale: 1 }}
@@ -157,7 +157,7 @@ const Contact = () => {
                                     <input
                                         type="email"
                                         name="email"
-                                        placeholder="hello@sharptechweddings.com"
+                                        placeholder="hello@dhadananha.com"
                                         value={formData.email}
                                         onChange={handleChange}
                                         required
@@ -216,7 +216,7 @@ const Contact = () => {
                                 ></textarea>
                             </div>
 
-                            <button type="submit" className="btn-sharptechweddings-submit">
+                            <button type="submit" className="btn-dhadananha-submit">
                                 Begin the Journey
                             </button>
                         </form>
@@ -447,7 +447,7 @@ const Contact = () => {
                     gap: 40px;
                 }
 
-                .btn-sharptechweddings-submit {
+                .btn-dhadananha-submit {
                     padding: 20px;
                     background: #C6A75E;
                     color: white;
@@ -461,7 +461,7 @@ const Contact = () => {
                     margin-top: 20px;
                 }
 
-                .btn-sharptechweddings-submit:hover {
+                .btn-dhadananha-submit:hover {
                     background: #B59650;
                     transform: translateY(-2px);
                     box-shadow: 0 10px 20px rgba(198, 167, 94, 0.15);

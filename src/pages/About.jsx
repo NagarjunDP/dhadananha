@@ -34,7 +34,7 @@ const About = () => {
                             We Plan || You Celebrate
                         </p>
                         <p>
-                            SharpTech Weddings is a creative collective dedicated to the art of celebration.
+                            Dhada Nanha Weddings is a creative collective dedicated to the art of celebration.
                             We believe that every wedding is a bespoke masterpiece, waiting to be curated with
                             precision, passion, and a touch of magic.
                         </p>

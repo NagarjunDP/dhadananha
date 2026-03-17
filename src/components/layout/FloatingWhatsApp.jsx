@@ -48,7 +48,7 @@ const FloatingCollective = () => {
                     >
                         {/* INSTAGRAM CTA */}
                         <motion.a
-                            href="https://www.instagram.com/sharptechweddings?igsh=Z244ZjF0eDhwNnRk"
+                            href="https://www.instagram.com/Dhada Nanhaigsh=Z244ZjF0eDhwNnRk"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="collective-item instagram"

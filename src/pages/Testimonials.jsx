@@ -41,7 +41,7 @@ const Testimonials = () => {
         <main className="testimonials-page">
             <section className="testimonials-hero">
                 <div className="container relative">
-                    <img src="/sharp_logo.jpeg" alt="" className="hero-ghost-logo" />
+                    <img src="/loogoo.jpg" alt="" className="hero-ghost-logo" />
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
@@ -53,7 +53,7 @@ const Testimonials = () => {
                             What our families <br /><span className="italic">have to say.</span>
                         </h1>
                         <p className="hero-subtext">
-                            Real stories of magical journeys, curated with love and precision by SharpTechWedding Events.
+                            Real stories of magical journeys, curated with love and precision by Dhada NanhaWedding Events.
                         </p>
                     </motion.div>
                 </div>

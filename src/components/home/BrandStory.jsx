@@ -12,7 +12,7 @@ const BrandStory = () => {
             transition={{ duration: 1.2 }}
             className="logo-anchor"
           >
-            <img src="/sharp_logo.jpeg" alt="SharpTechWedding Events" className="brand-badge" />
+            <img src="/loogoo.jpg" alt="Dhada NanhaWedding Events" className="brand-badge" />
           </motion.div>
 
           <div className="editorial-grid">
@@ -25,7 +25,7 @@ const BrandStory = () => {
               <div className="image-frame">
                 <img
                   src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80"
-                  alt="SharpTechWedding Events Editorial"
+                  alt="Dhada NanhaWedding Events Editorial"
                   className="editorial-image"
                 />
               </div>
@@ -38,10 +38,10 @@ const BrandStory = () => {
               className="grid-col text-col"
             >
               <span className="eyebrow">The Collective</span>
-              <h2 className="section-title">Where modern luxury<br />meets timeless tradition.</h2>
+              <h2 className="section-title">Where modern luxury<br />meets beautiful birthdays.</h2>
               <p className="body-text">
-                SharpTechWedding Events is more than an event agency; it is a creative collective dedicated to the art of celebration.
-                We believe that every wedding is a bespoke masterpiece, waiting to be curated with precision,
+                Dhada Nanha is a creative women-led collective dedicated to the art of birthday celebration.
+                We believe that every birthday is a bespoke masterpiece, waiting to be curated with high-end decorations,
                 passion, and a touch of magic.
               </p>
               <p className="body-text">
@@ -50,7 +50,7 @@ const BrandStory = () => {
               </p>
               <div className="signature-block">
                 <span className="signature-label">Artfully Curated by</span>
-                <span className="signature-name">SHARPTECH WEDDINGS EVENTS</span>
+                <span className="signature-name">AMAN CHANNANMEHAR</span>
               </div>
             </motion.div>
 
@@ -63,7 +63,7 @@ const BrandStory = () => {
               <div className="image-frame small">
                 <img
                   src="https://images.unsplash.com/photo-1549416878-b9ca95e26903?auto=format&fit=crop&q=80"
-                  alt="SharpTechWedding Events Detail"
+                  alt="Dhada NanhaWedding Events Detail"
                   className="editorial-image"
                 />
               </div>

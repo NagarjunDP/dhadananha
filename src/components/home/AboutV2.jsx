@@ -14,8 +14,7 @@ const AboutV2 = () => {
                             transition={{ duration: 1.5, ease: [0.16, 1, 0.3, 1] }}
                             className="logo-style-header"
                         >
-                            <span className="brand-label">THE COLLECTIVE</span>
-                            <h2 className="brand-title">SHARPTECH WEDDINGS</h2>
+                            <h2 className="brand-title">Dhada Nanha</h2>
                         </motion.div>
 
                         <div className="narrative-wrap">
@@ -27,10 +26,10 @@ const AboutV2 = () => {
                             >
                                 <h3 className="sub-tagline italic">Where modern luxury meets timeless tradition.</h3>
                                 <p className="body-text">
-                                    SharpTech Weddings is more than an event agency; it is a creative collective
-                                    dedicated to the art of celebration. We believe that every wedding
-                                    is a bespoke masterpiece, waiting to be curated with precision,
-                                    passion, and a touch of magic.
+                                    Dhada Nanha is a creative women-led collective
+                                    dedicated to the art of birthday celebration. We believe that every event
+                                    is a bespoke masterpiece, waiting to be curated with high-end
+                                    decorations and beautiful photography.
                                 </p>
                             </motion.div>
 
@@ -42,12 +41,12 @@ const AboutV2 = () => {
                             >
                                 <p className="body-text">
                                     Our approach is rooted in the philosophy of high-end editorial
-                                    storytelling—where every detail, from the first light to the final
-                                    dance, is part of a larger narrative.
+                                    storytelling—where every detail, from the first balloon to the final
+                                    photograph, is part of a larger narrative.
                                 </p>
                                 <div className="editorial-signature">
-                                    <span className="sc-label">ARTFULLY CURATED BY</span>
-                                    <span className="sc-brand">SHARPTECH WEDDINGS</span>
+                                    <span className="sc-label">FOUNDED & CURATED BY</span>
+                                    <span className="sc-brand">AMAN CHANNANMEHAR</span>
                                 </div>
                             </motion.div>
                         </div>
@@ -60,10 +59,10 @@ const AboutV2 = () => {
                 <div className="container">
                     <div className="stats-row">
                         {[
-                            { val: '100+', label: 'CELEBRATIONS', highlight: true },
-                            { val: '06', label: 'SERVICES', highlight: true },
-                            { val: '03', label: 'VISIONARIES', highlight: true },
-                            { val: '100%', label: 'PROMISE', highlight: true }
+                            { val: '186+', label: 'EVENTS', highlight: true },
+                            { val: '194+', label: 'CLIENTS', highlight: true },
+                            { val: '01', label: 'FOUNDER', highlight: true },
+                            { val: '100%', label: 'MAGIC', highlight: true }
                         ].map((s, i) => (
                             <motion.div
                                 key={i}

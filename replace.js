@@ -2,15 +2,28 @@ const fs = require('fs');
 const path = require('path');
 
 const replacements = [
-    { regex: /Vadhaiyaan/g, replace: 'SharpTechWedding Events' },
-    { regex: /vadhaiyaan\.com/g, replace: 'sharptechweddings.com' },
-    { regex: /vadhaiyaan/gi, replace: 'sharptechweddings' }, // lower case instances (like urls, handles)
-    { regex: /https:\/\/instagram\.com\/sharptechweddings/g, replace: 'https://www.instagram.com/sharptechweddings?igsh=Z244ZjF0eDhwNnRk' },
-    { regex: /\+91 98115 67604/g, replace: '+91 79761 56059' },
-    { regex: /\+919811567604/g, replace: '+917976156059' },
-    { regex: /919811567604/g, replace: '917976156059' },
-    { regex: /\/logo-v2\.png/g, replace: '/sharp_logo.jpeg' },
-    { regex: /VADHAIYAAN/g, replace: 'SHARPTECHWEDDING EVENTS' }
+    { regex: /SharpTechWedding Events/g, replace: 'Dhada Nanha' },
+    { regex: /SharpTech Weddings/g, replace: 'Dhada Nanha' },
+    { regex: /SharpTechWeddings/g, replace: 'Dhada Nanha' },
+    { regex: /sharptechweddings\.com/g, replace: 'dhadananha.com' },
+    { regex: /sharptechweddings/gi, replace: 'dhadananha' },
+    { regex: /https:\/\/www\.instagram\.com\/sharptechweddings\?igsh=Z244ZjF0eDhwNnRk/g, replace: 'https://www.instagram.com/dhada_nanha/' },
+    { regex: /\+91 79761 56059/g, replace: '+91 7087450442' },
+    { regex: /\+917976156059/g, replace: '+917087450442' },
+    { regex: /917976156059/g, replace: '917087450442' },
+    { regex: /\/sharp_logo\.jpeg/g, replace: '/logo.jpg' }, 
+    { regex: /\/logo-v2\.png/g, replace: '/logo.jpg' }, 
+    { regex: /SHARPTECHWEDDING EVENTS/g, replace: 'DHADA NANHA' },
+    { regex: /Dhada NanhaWedding Events/g, replace: 'Dhada Nanha' },
+    { regex: /Dhada Nanha WEDDINGS EVENTS/g, replace: 'Dhada Nanha' },
+    { regex: /Dhada Nanha Weddings/g, replace: 'Dhada Nanha' },
+    { regex: /Dhada Nanha WEDDINGS/g, replace: 'Dhada Nanha' },
+    { regex: /Weddings/g, replace: 'Birthdays' },
+    { regex: /Wedding/g, replace: 'Birthday' },
+    { regex: /weddings/g, replace: 'birthdays' },
+    { regex: /wedding/g, replace: 'birthday' },
+    { regex: /WEDDINGS/g, replace: 'BIRTHDAYS' },
+    { regex: /WEDDING/g, replace: 'BIRTHDAY' }
 ];
 
 function walkSync(dir, filelist = []) {

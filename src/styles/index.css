@@ -1,25 +1,25 @@
 :root {
-  /* Color Palette — WEDDING VOGUE MINIMAL */
-  --color-primary: #C9924A;
-  /* Logo Gold for accents only */
-  --color-secondary: #1A1A1A;
-  /* Deep Charcoal for primary text */
-  --color-bg: #FFFFFF;
-  /* Pure White background */
-  --color-off-white: #FDFDFB;
-  /* Subtle off-white for alternate sections */
-  --color-mist: #F8F5F0;
-  /* Soft beige for service blocks/why-us */
-  --color-accent-line: rgba(201, 146, 74, 0.4);
-  /* Thin delicate lines */
-  --color-white: #FFFFFF;
-  --color-charcoal: #1A1A1A;
-  --color-text-muted: #666666;
+  /* Color Palette — SOFT LUXURY EDITORIAL MINIMAL */
+  --color-primary: #C9A96E;
+  /* Logo Champagne Gold for accents */
+  --color-secondary: #2C4A3E;
+  /* Deep Forest Green for primary text */
+  --color-bg: #FAF6F1;
+  /* Warm Ivory background */
+  --color-off-white: #FFFFFF;
+  /* Pure white for alternate sections */
+  --color-mist: #F2C4B8;
+  /* Soft Blush Rose for service blocks/why-us */
+  --color-accent-line: rgba(201, 169, 110, 0.4);
+  /* Thin delicate gold lines */
+  --color-white: #FAF6F1;
+  --color-charcoal: #2C4A3E;
+  --color-text-muted: #5b796d;
 
   /* Typography — EDITORIAL SCALE */
   --font-display: 'Cormorant Garamond', serif;
-  --font-ui: 'Jost', sans-serif;
-  --font-body: 'Jost', sans-serif;
+  --font-ui: 'DM Sans', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
 
   /* Spacing System */
   --section-padding-desktop: 100px 0;

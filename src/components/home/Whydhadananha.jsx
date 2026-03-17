@@ -29,9 +29,9 @@ const reasons = [
   }
 ];
 
-const WhySharpTechWeddings = () => {
+const Whydhadananha = () => {
   return (
-    <section className="why-sharptechweddings section">
+    <section className="why-dhadananha section">
       <div className="container">
         <div className="why-header">
           <motion.span
@@ -40,7 +40,7 @@ const WhySharpTechWeddings = () => {
             viewport={{ once: true }}
             className="eyebrow"
           >
-            WHY SHARPTECH WEDDINGS
+            WHY Dhada Nanha WEDDINGS
           </motion.span>
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
@@ -77,7 +77,7 @@ const WhySharpTechWeddings = () => {
       </div>
 
       <style jsx>{`
-        .why-sharptechweddings {
+        .why-dhadananha {
           background-color: #FFFFFF;
           padding: 120px 0;
           overflow: hidden;
@@ -196,7 +196,7 @@ const WhySharpTechWeddings = () => {
         }
 
         @media (max-width: 768px) {
-          .why-sharptechweddings {
+          .why-dhadananha {
             padding: 80px 0;
           }
 
@@ -217,4 +217,4 @@ const WhySharpTechWeddings = () => {
   );
 };
 
-export default WhySharpTechWeddings;
+export default Whydhadananha;

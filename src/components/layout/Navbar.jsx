@@ -47,8 +47,8 @@ const Navbar = () => {
         {/* Centered Circular Logo */}
         <Link to="/" className="logo-wrapper">
           <img
-            src="/logo.png"
-            alt="SharpTech Weddings"
+            src="/loogoo.jpg"
+            alt="Dhada Nanha Weddings"
             className="brand-logo"
           />
         </Link>
@@ -78,7 +78,7 @@ const Navbar = () => {
           </ul>
           <div className="nav-extra">
             <a
-              href="https://www.instagram.com/sharptechweddings"
+              href="https://www.instagram.com/dhadananha"
               target="_blank"
               rel="noopener noreferrer"
               className="nav-instagram"
@@ -113,7 +113,7 @@ const Navbar = () => {
               PLAN NOW
             </Link>
             <div className="social-links">
-              <a href="https://www.instagram.com/sharptechweddings?igsh=Z244ZjF0eDhwNnRk" target="_blank" rel="noopener noreferrer"><Instagram size={24} /></a>
+              <a href="https://www.instagram.com/Dhada Nanhaigsh=Z244ZjF0eDhwNnRk" target="_blank" rel="noopener noreferrer"><Instagram size={24} /></a>
               <a href="tel:+917976156059"><Phone size={24} /></a>
             </div>
           </div>
@@ -177,10 +177,14 @@ const Navbar = () => {
         }
 
         .brand-logo {
-          height: 90px;
-          width: 90px;
-          object-fit: cover;
+          height: 70px;
+          width: 70px;
+          object-fit: contain;
           border-radius: 50%;
+          background: #fff;
+          padding: 8px;
+          box-sizing: border-box;
+          box-shadow: 0 4px 15px rgba(0,0,0,0.1);
           transition: all 0.5s ease;
         }
 
@@ -296,12 +300,12 @@ const Navbar = () => {
         }
 
         @media (max-width: 992px) {
-          .navbar { padding: 15px 0; }
+          .navbar { padding: 10px 0; }
           
           .nav-container {
-            width: 90%;
-            height: 70px;
-            padding: 0 20px;
+            width: 92%;
+            height: 55px;
+            padding: 0 15px;
           }
 
           .desktop-only { display: none !important; }
@@ -313,13 +317,14 @@ const Navbar = () => {
           }
 
           .logo-wrapper {
-            height: 90px;
-            width: 90px;
+            height: 60px;
+            width: 60px;
           }
 
           .brand-logo {
             height: 100%;
             width: 100%;
+            padding: 6px;
           }
         }
 

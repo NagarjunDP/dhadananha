@@ -5,7 +5,7 @@ import ServiceCards from '../components/home/ServiceCards';
 import PortfolioMasonry from '../components/home/PortfolioMasonry';
 import OurFilms from '../components/home/OurFilms';
 import DropboxTeasers from '../components/home/DropboxTeasers';
-import WhySharpTechWeddings from '../components/home/WhySharpTechWeddings';
+import Whydhadananha from '../components/home/Whydhadananha';
 import TestimonialsSlider from '../components/home/TestimonialsSlider';
 import InstagramFeed from '../components/home/InstagramFeed';
 import CtaBanner from '../components/home/CtaBanner';
@@ -18,7 +18,7 @@ const Home = () => {
             <ServiceCards />
 
 
-            <WhySharpTechWeddings />
+            <Whydhadananha />
             <TestimonialsSlider />
 
             <CtaBanner />

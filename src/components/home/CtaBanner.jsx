@@ -13,7 +13,7 @@ const CtaBanner = () => {
             transition={{ duration: 0.8 }}
           >
             <div className="cta-header">
-              <img src="/logo.png" alt="SharpTechWedding Events Crown" className="cta-logo-minimal" />
+              <img src="/loogoo.jpg" alt="Dhada NanhaWedding Events Crown" className="cta-logo-minimal" />
               <h2 className="cta-title-minimal">Ready to begin your journey?</h2>
             </div>
 
@@ -21,7 +21,7 @@ const CtaBanner = () => {
 
             <div className="cta-actions-slim">
               <div className="action-row">
-                <a href="mailto:hello@sharptechweddings.com" className="cta-pill">Email Us</a>
+                <a href="mailto:hello@dhadananha.com" className="cta-pill">Email Us</a>
                 <a href="tel:+917976156059" className="cta-pill">Call Directly</a>
                 <a
                   href="https://wa.me/917976156059"

@@ -12,8 +12,7 @@ const Hero = () => {
   // Subtle parallax effect
   const y = useTransform(scrollY, [0, 500], [0, 80]);
 
-  const videoUrl =
-    "https://res.cloudinary.com/dvixsy4wh/video/upload/f_auto,q_auto,vc_auto/07_HALDI_TEASER_twxkxv";
+  const videoUrl = "/hero_bg_first.mp4";
 
   return (
     <section className="hero">
@@ -53,29 +52,29 @@ const Hero = () => {
           {/* Logo Branding - Ultra Grandeur Scale */}
           <div className="hero-logo-container">
             <img
-              src="/logo.png"
-              alt="SharpTech Weddings"
+              src="/loogoo.jpg"
+              alt="Dhada Nanha Weddings"
               className="hero-brand-logo-max"
             />
           </div>
 
           <div className="text-blur-wrapper">
             <div className="hero-label-minimal">
-              WEDDING PLANNING SERVICE
+              BIRTHDAY DECORATION & PHOTOGRAPHY
             </div>
 
             <h1 className="hero-title-refined">
-              Luxury Wedding Planner in <br />
-              <span className="highlight-magical">North India.</span>
+              Beautiful Birthdays in <br />
+              <span className="highlight-magical">Chandigarh, Panjab.</span>
             </h1>
 
             <p className="hero-subtext-refined">
-              We Plan || You Celebrate
+              High-End Decor • Starting from ₹13K
             </p>
           </div>
 
           <div className="hero-actions-creative">
-            <Link to="/contact" className="btn-sharptechweddings-gold">
+            <Link to="/contact" className="btn-dhadananha-gold">
               <span className="btn-text">PLAN NOW</span>
               <div className="btn-glow" />
             </Link>
@@ -141,8 +140,14 @@ const Hero = () => {
         }
 
         .hero-brand-logo-max {
-          height: 280px;
-          /* removed filter for jpeg */
+          height: 140px;
+          width: 140px;
+          object-fit: contain;
+          border-radius: 50%;
+          background: #fff;
+          padding: 15px;
+          box-sizing: border-box;
+          box-shadow: 0 10px 30px rgba(0,0,0,0.15);
           opacity: 0.98;
           transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
         }
@@ -209,7 +214,7 @@ const Hero = () => {
           margin-top: 30px;
         }
 
-        .btn-sharptechweddings-gold {
+        .btn-dhadananha-gold {
           position: relative;
           text-decoration: none;
           padding: 18px 55px;
@@ -245,17 +250,17 @@ const Hero = () => {
           z-index: 1;
         }
 
-        .btn-sharptechweddings-gold:hover {
+        .btn-dhadananha-gold:hover {
           transform: translateY(-5px) scale(1.03);
           box-shadow: 0 20px 50px rgba(198, 167, 94, 0.5);
           background: #D4B66B; /* Slightly lighter gold on hover */
         }
 
-        .btn-sharptechweddings-gold:hover .btn-glow {
+        .btn-dhadananha-gold:hover .btn-glow {
           opacity: 1;
         }
 
-        .btn-sharptechweddings-gold:hover .btn-text {
+        .btn-dhadananha-gold:hover .btn-text {
           letter-spacing: 0.55em;
           text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
         }
@@ -272,7 +277,9 @@ const Hero = () => {
 
         @media (max-width: 768px) {
           .hero-brand-logo-max {
-            height: 180px;
+            height: 110px;
+            width: 110px;
+            padding: 12px;
           }
           
           .text-blur-wrapper {
@@ -284,7 +291,7 @@ const Hero = () => {
             font-size: 26px;
           }
 
-          .btn-sharptechweddings-gold {
+          .btn-dhadananha-gold {
             padding: 14px 45px;
             border-radius: 100px / 40px;
           }

@@ -10,10 +10,10 @@ const Footer = () => {
       <div className="container">
         {/* THE BRAND FINALE — ULTRA LOGO */}
         <div className="footer-hero">
-          <img src="/logo.png" alt="SharpTechWedding Events" className="footer-logo-massive" />
+          <img src="/loogoo.jpg" alt="Dhada NanhaWedding Events" className="footer-logo-massive" />
           <div className="footer-tagline-wrap">
-            <span className="eyebrow-gold">ESTABLISHED IN EXCELLENCE</span>
-            <h2 className="footer-statement">Making your <span className="italic">most beautiful</span> moments last forever.</h2>
+            <span className="eyebrow-gold">FOUNDED BY AMAN CHANNANMEHAR</span>
+            <h2 className="footer-statement">Making your <span className="italic">most beautiful birthdays</span> last forever.</h2>
           </div>
         </div>
 
@@ -34,19 +34,19 @@ const Footer = () => {
           <div className="footer-contact">
             <span className="footer-label">GET IN TOUCH</span>
             <div className="contact-details">
-              <a href="mailto:hello@sharptechweddings.com" className="contact-link-gold">hello@sharptechweddings.com</a>
-              <a href="tel:+917976156059" className="contact-link-gold">+91 79761 56059</a>
-              <p className="location-text">New Delhi, India</p>
+              <a href="mailto:hello@dhadananha.com" className="contact-link-gold">hello@dhadananha.com</a>
+              <a href="tel:+917087450442" className="contact-link-gold">+91 7087450442</a>
+              <p className="location-text">Chandigarh, Panjab</p>
             </div>
           </div>
 
           <div className="footer-social">
             <span className="footer-label">SOCIAL</span>
             <div className="social-stack">
-              <a href="https://www.instagram.com/sharptechweddings?igsh=Z244ZjF0eDhwNnRk" target="_blank" rel="noopener noreferrer" className="social-item">
+              <a href="https://www.instagram.com/Dhada Nanhaigsh=Z244ZjF0eDhwNnRk" target="_blank" rel="noopener noreferrer" className="social-item">
                 <Instagram size={18} /> <span>Instagram</span>
               </a>
-              <a href="https://youtube.com/@sharptechweddings" target="_blank" rel="noopener noreferrer" className="social-item">
+              <a href="https://youtube.com/@dhadananha" target="_blank" rel="noopener noreferrer" className="social-item">
                 <Youtube size={18} /> <span>Youtube</span>
               </a>
             </div>
@@ -56,7 +56,7 @@ const Footer = () => {
         {/* BOTTOM LEGAL STRIP */}
         <div className="footer-legal">
           <div className="legal-left">
-            © {currentYear} SHARPTECH WEDDINGS EVENTS · ALL RIGHTS RESERVED
+            © {currentYear} Dhada Nanha · ALL RIGHTS RESERVED
           </div>
           <div className="legal-right">
             <span className="legal-link">PRIVACY POLICY</span>

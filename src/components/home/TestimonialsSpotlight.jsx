@@ -13,7 +13,7 @@ const testimonials = [
     },
     {
         id: 2,
-        quote: "SharpTechWedding Events understands the soul of an Indian wedding. Every detail felt personal, intentional, and radiant.",
+        quote: "Dhada NanhaWedding Events understands the soul of an Indian wedding. Every detail felt personal, intentional, and radiant.",
         author: "MEERA & ROHIT KAPOOR",
         location: "MUMBAI",
         date: "OCTOBER 2024",
